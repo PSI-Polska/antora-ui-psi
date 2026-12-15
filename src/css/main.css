@@ -48,9 +48,27 @@
 }
 
 #springlogo,
-#springlogo-foot {
+#springlogo-dark,
+#springlogo-foot,
+.navbar-logo {
   height: 45px;
   max-width: 250px;
+}
+
+.navbar-logo.logo-dark {
+  display: none;
+}
+
+.navbar-logo.logo-light {
+  display: block;
+}
+
+html.dark-theme .navbar-logo.logo-light {
+  display: none;
+}
+
+html.dark-theme .navbar-logo.logo-dark {
+  display: block;
 }
 
 footer #social-icons {
